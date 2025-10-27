@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica de Botones</title>
+
+  <!-- Fuente para los botones -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome para iconos de marcas -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      min-height: 100vh;
+      background: #ffe6e6;
+      margin: 0;
+    }
+
+    h1 {
+      color: #800000;
+      text-shadow: 1px 1px 2px #ffcccc;
+    }
+
+    .boton {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.3s;
+      text-decoration: none; /* Para <a> */
+    }
+
+    .boton i {
+      font-size: 22px;
+    }
+
+    .boton:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    /* Colores personalizados de cada botón */
+    .boton-facebook { background-color: #1877f2; }
+    .boton-twitter { background-color: #1da1f2; }
+    .boton-instagram { background-color: #e1306c; }
+    .boton-youtube { background-color: #ff0000; }
+  </style>
+</head>
+<body>
+  <h1>Mis Botones de Aplicaciones</h1>
+
+  <a href="https://www.facebook.com" target="_blank" class="boton boton-facebook">
+    <i class="fab fa-facebook-f"></i> Facebook
+  </a>
+
+  <a href="https://www.twitter.com" target="_blank" class="boton boton-twitter">
+    <i class="fab fa-twitter"></i> Twitter
+  </a>
+
+  <a href="https://www.instagram.com" target="_blank" class="boton boton-instagram">
+    <i class="fab fa-instagram"></i> Instagram
+  </a>
+
+  <a href="https://www.youtube.com" target="_blank" class="boton boton-youtube">
+    <i class="fab fa-youtube"></i> YouTube
+  </a>
+
+</body>
+</html>
